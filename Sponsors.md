@@ -1,0 +1,11 @@
+# Current Sponsors
+![mozilla](https://letsencrypt.org/images/mozilla-logo.png)
+![akamai](https://letsencrypt.org/images/akamai-logo.png)
+![cisco](https://letsencrypt.org/images/cisco-logo.png)
+![eff-logo](https://letsencrypt.org/images/eff-logo.png)
+![identrust](https://letsencrypt.org/images/identrust-logo.png)
+![isoc](https://letsencrypt.org/images/isoc.png)
+![automattic](https://letsencrypt.org/images/automattic-logo.png)
+![ala](https://letsencrypt.org/images/ala.png)
+![shopify](https://letsencrypt.org/images/shopify.png)
+![cyon](https://letsencrypt.org/images/cyon.png)
